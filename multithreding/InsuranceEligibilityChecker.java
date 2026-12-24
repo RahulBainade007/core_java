@@ -1,0 +1,6 @@
+package multithreding;
+
+class fsf
+{
+	
+}
