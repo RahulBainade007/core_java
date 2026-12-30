@@ -19,7 +19,8 @@ public class ProductSorting {
 	         Productt p=new Productt(name, price);
 	    	 ProductList.add(p);
 	     }
-	     Collections.sort(ProductList);
+	     
+
 	     
 	     for (Productt product : ProductList) 
 	     {

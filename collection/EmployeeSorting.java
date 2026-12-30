@@ -2,6 +2,7 @@ package collection;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Comparator;
 
 public class EmployeeSorting {
 
@@ -17,7 +18,10 @@ public class EmployeeSorting {
 	    	 String name=IO.readln();
 	    	 
 	        Employee e=new Employee(employeeid, name);
+	        Employeelist.add(e);
 	     }
+	     
+	     Comparator<T>
 	     Collections.sort(Employeelist);
 	     
 	     for (Employee employee : Employeelist) 

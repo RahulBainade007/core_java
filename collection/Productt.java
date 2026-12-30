@@ -23,6 +23,5 @@ public class Productt implements Comparable<Productt>
 	{
 		IO.println("Product Name: "+productName+" , Price: "+price);
 	}
-	
 
 }

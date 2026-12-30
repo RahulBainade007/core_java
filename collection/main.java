@@ -54,3 +54,47 @@ class Student implements Comparable<Student>
 	}
 	
 }
+class Solution {
+    public String removeDuplicates(String s) {
+
+      Set<Character> set=new HashSet<Character>();
+
+      for (Character ch : s.toCharArray()) 
+
+      {
+
+	    if(set.contains(ch))
+
+	    {
+
+	    	set.remove(ch);
+
+	    }
+
+	    else
+
+	    {
+
+	    	set.add(ch);
+
+	    }
+
+     	}
+
+       StringBuilder output=new StringBuilder();
+
+       
+       for(char z: set)
+
+       {
+    	   output.append(z);
+
+       }
+    
+
+       return output.toString();
+
+    } 
+
+
+}

@@ -1,50 +1,51 @@
-package coderide;
-import java.util.*;
+import java.util.HashSet;
+import java.util.Objects;
+import java.util.Scanner;
+import java.util.Set;
 
 public class Main {
     public static void main(String[] args) {
-       
-    	String arr[]=new String[3];
     	
-    	for(int i=0;i<3;i++)
+    	HashSet<Employee> hs= new HashSet<Employee>();
+    	
+    	int num=Integer.parseInt(IO.readln());
+    	
+    	for(int i=0;i<num;i++)
     	{
-    		arr[i]=IO.readln();
+    		int employeeid=Integer.parseInt(IO.readln());
+    		String name=IO.readln();
+    		Employee e=new Employee(employeeid, name);
+    		hs.add(e);
+    		IO.println("Hash Code: "+e.hashCode());
     	}
-    	
-    	List<String>EmployeeList=List.of(arr);
-    	
-    	EmployeeNames e=new EmployeeNames(EmployeeList);
-    	
-    	String name=IO.readln();
-    	e.removeName(name);
-    	e.displayName();
-    	
-    
+    	IO.println(hs.size());
     }
 }
-class EmployeeNames
-{
-	List<String> EmployeeNames;
 
-	public EmployeeNames(List<String> employeeNames) {
+class Employee
+{
+	private int employeeid;
+	private String name;
+	public Employee(int employeeid, String name) {
 		super();
-		EmployeeNames = employeeNames;
+		this.employeeid = employeeid;
+		this.name = name;
 	}
-	public void removeName(String name)
-	{
-		try
-		{
-			EmployeeNames.remove(name);
-		}
-		catch(UnsupportedOperationException e)
-		{
-			IO.println("Cannot modify list");
-		}
+	@Override
+	public int hashCode() {
+		return 1;
 	}
-	public void displayName()
-	{
-		IO.println("Names: "+EmployeeNames);
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Employee other = (Employee) obj;
+		return employeeid == other.employeeid;
 	}
 	
-   
+	
 }
