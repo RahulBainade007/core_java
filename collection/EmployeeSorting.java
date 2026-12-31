@@ -21,8 +21,8 @@ public class EmployeeSorting {
 	        Employeelist.add(e);
 	     }
 	     
-	     Comparator<T>
-	     Collections.sort(Employeelist);
+	     //Comparator<T>
+	     //Collections.sort(Employeelist);
 	     
 	     for (Employee employee : Employeelist) 
 	     {
